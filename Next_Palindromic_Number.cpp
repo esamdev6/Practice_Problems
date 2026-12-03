@@ -1,3 +1,7 @@
+// Created by Muhammad Esam 
+// date 3 December 2026
+// Alhamdulillah
+
 #include<iostream>
 using namespace std;
 
