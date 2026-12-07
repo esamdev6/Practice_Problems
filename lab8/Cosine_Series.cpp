@@ -12,7 +12,7 @@ Calculate the approximation using the first given terms of series :
 #include<iomanip>
 using namespace std;
 float fact(int n);
-int power(int n,int i);
+float power(float n,int i);
 int main(){
 
     float sum=1.0,num=0.0;
@@ -23,14 +23,13 @@ int main(){
     cin>>term;
     int j=2;
     for(int i=2;i<=term;i++){
-        int factorial=0,powerd=0;
-        float divider=0.0;
+        int factorial=0;
+        float divider=0.0,powerd=0;
         factorial=fact(j);
         powerd=power(num,j);
      //   cout<<factorial<<endl;
      //   cout<<powerd<<endl;
         j=j+2;
-        cout<<fixed<<setprecision(2);
     //   divider=float(powerd/factorial);
         divider=powerd/factorial;
      //   cout<<divider<<endl;
@@ -54,8 +53,8 @@ float fact(int n){
     return mul;
 }
 
-int power(int n,int i){
-    int mul=1;
+float power(float n,int i){
+    float mul=1;
 
     for(int j=1;j<=i;j++){
         mul=mul*n;
